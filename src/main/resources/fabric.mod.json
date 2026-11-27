@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "creativek",
+  "version": "${version}",
+  "name": "Creative K",
+  "description": "Press K to open the creative inventory screen (client-side).",
+  "environment": "client",
+  "entrypoints": { "client": ["com.example.creativek.CreativeKClient"] },
+  "depends": { "fabricloader": ">=0.21.1", "minecraft": "~26.3", "fabric-api": "*" }
+}
